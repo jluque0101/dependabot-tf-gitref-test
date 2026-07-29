@@ -10,7 +10,7 @@ module "vpc_gitref_tag" {
 
 # CASE 2 — github.com shorthand source pinned to a semver TAG. Expectation: BUMP PR.
 module "sg_gitref_tag" {
-  source = "github.com/terraform-aws-modules/terraform-aws-security-group?ref=v4.17.2"
+  source = "github.com/terraform-aws-modules/terraform-aws-security-group?ref=v6.0.0"
 }
 
 # CASE 3 — git::https source pinned to a COMMIT SHA (the SHA of tag v5.0.0).
