@@ -1,0 +1,13 @@
+# INFRA-3307 empirical test config. No grouping on purpose, so each module that
+# Dependabot considers updatable produces its own PR — making it unambiguous
+# which source styles (git tag / git SHA / registry) get bumped.
+version: 2
+
+updates:
+  - package-ecosystem: "terraform"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore(deps)"
