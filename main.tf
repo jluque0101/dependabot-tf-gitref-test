@@ -5,7 +5,7 @@
 
 # CASE 1 — git::https source pinned to a semver TAG. Expectation: BUMP PR.
 module "vpc_gitref_tag" {
-  source = "git::https://github.com/terraform-aws-modules/terraform-aws-vpc.git?ref=v5.0.0"
+  source = "git::https://github.com/terraform-aws-modules/terraform-aws-vpc.git?ref=v6.6.1"
 }
 
 # CASE 2 — github.com shorthand source pinned to a semver TAG. Expectation: BUMP PR.
