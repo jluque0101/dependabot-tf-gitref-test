@@ -22,5 +22,5 @@ module "vpc_gitref_sha" {
 # CASE 4 — Terraform Registry module (baseline both tools support). Expectation: BUMP PR.
 module "acm_registry" {
   source  = "terraform-aws-modules/acm/aws"
-  version = "4.3.0"
+  version = "6.3.1"
 }
